@@ -1,0 +1,4 @@
+<odoo>
+    <menuitem id="training_main_items" name="Training parent"/>
+    <menuitem id="training_menu_first" name="First" parent="training_main_items"/>
+</odoo>
